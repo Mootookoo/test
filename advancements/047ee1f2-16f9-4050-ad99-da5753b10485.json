@@ -1,0 +1,25 @@
+{
+  "minecraft:recipes/decorations/crafting_table": {
+    "criteria": {
+      "unlock_right_away": "2025-08-02 10:46:19 -0400"
+    },
+    "done": true
+  },
+  "minecraft:adventure/heart_transplanter": {
+    "criteria": {
+      "place_creaking_heart_awake": "2025-08-02 11:04:22 -0400"
+    },
+    "done": true
+  },
+  "minecraft:adventure/adventuring_time": {
+    "criteria": {
+      "minecraft:eroded_badlands": "2025-08-02 11:03:26 -0400",
+      "minecraft:desert": "2025-08-02 11:03:08 -0400",
+      "minecraft:dark_forest": "2025-08-02 11:04:25 -0400",
+      "minecraft:stony_shore": "2025-08-02 10:46:20 -0400",
+      "minecraft:pale_garden": "2025-08-02 11:04:05 -0400"
+    },
+    "done": false
+  },
+  "DataVersion": 4440
+}
